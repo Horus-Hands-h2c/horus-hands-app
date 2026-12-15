@@ -23,8 +23,6 @@
 
 Version 1.3 (versionCode 4), for Android 7.0 and newer. Release notes and the APK: [v1.3](https://github.com/Horus-Hands-h2c/horus-hands-app/releases/tag/v1.3).
 
-1.3 is signed with a new signing key, so it will not install over 1.2. Uninstall the old app first, then install the file. Later versions install over it normally.
-
 APK SHA-256: `61de409721db4fba7ca35ae36358a219bf84f384dd92f13d1a30dd0430eb120d`
 
 ## Features
