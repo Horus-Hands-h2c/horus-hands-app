@@ -6,11 +6,11 @@ It opens the Horus Hands website full screen, so it always matches the site: htt
 
 ## Install (Android 7.0 or newer)
 
-1. Download [HorusHands-1.3.apk](https://github.com/Horus-Hands-h2c/horus-hands-app/releases/download/v1.3/HorusHands-1.3.apk).
+1. Download [HorusHands-1.10.apk](https://github.com/Horus-Hands-h2c/horus-hands-app/releases/download/v1.10/HorusHands-1.10.apk).
 2. Open the file. If Android asks, allow "Install unknown apps" for your browser or file manager.
 3. Tap Install. If Google Play Protect warns you, tap More details, then Install anyway. The warning appears because the app is not on Google Play yet.
 
-APK SHA-256: 61de409721db4fba7ca35ae36358a219bf84f384dd92f13d1a30dd0430eb120d
+APK SHA-256: 387921c2cafca765550b4c5f8aebd790cf951cdf59833bcea56eac401315d2d6
 
 iPhone: APK files do not work on iOS. Open the website in Safari, tap Share, then Add to Home Screen.
 
