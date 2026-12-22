@@ -21,9 +21,9 @@
 
 ## Latest release
 
-Version 1.10 (versionCode 11), for Android 7.0 and newer. Release notes and the APK: [v1.10](https://github.com/Horus-Hands-h2c/horus-hands-app/releases/tag/v1.10).
+Version 1.11 (versionCode 12), for Android 7.0 and newer. Release notes and the APK: [v1.11](https://github.com/Horus-Hands-h2c/horus-hands-app/releases/tag/v1.11).
 
-APK SHA-256: `387921c2cafca765550b4c5f8aebd790cf951cdf59833bcea56eac401315d2d6`
+APK SHA-256: `8dd184ebd0b623bb3a293217b6f68d144b199543f9a1c421e41a8661cd5f5920`
 
 ## Features
 
@@ -35,7 +35,7 @@ APK SHA-256: `387921c2cafca765550b4c5f8aebd790cf951cdf59833bcea56eac401315d2d6`
 
 ## Install (Android 7.0 or newer)
 
-1. Download [HorusHands-1.10.apk](https://github.com/Horus-Hands-h2c/horus-hands-app/releases/download/v1.10/HorusHands-1.10.apk) and open it.
+1. Download [HorusHands-1.11.apk](https://github.com/Horus-Hands-h2c/horus-hands-app/releases/download/v1.11/HorusHands-1.11.apk) and open it.
 2. If Android asks, allow "Install unknown apps" for your browser or file manager.
 3. Tap **Install**. If Google Play Protect shows a warning, tap **More details**, then **Install anyway**.
 
